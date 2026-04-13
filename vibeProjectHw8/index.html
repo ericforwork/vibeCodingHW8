@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>理財人格測驗 - 探索你的金錢性格</title>
+    <link rel="stylesheet" href="src/style/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <div class="container" id="quiz-container">
+            <div class="quiz-header">
+                <span id="question-count">問題 1 / 10</span>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress"></div>
+                </div>
+            </div>
+            <h1 id="question-text">載入中...</h1>
+            <div class="options-list" id="options">
+                <!-- 選項將動態插入 -->
+            </div>
+        </div>
+
+        <div class="container result-card" id="result-container">
+            <p class="text-dim">你的專屬人格分析結果</p>
+            <h2 class="personality-name" id="personality-name">穩健守護者</h2>
+            <p id="personality-desc">...</p>
+            
+            <div class="allocation-chart">
+                <p style="margin-bottom: 1rem;">推薦資產配置建議</p>
+                <div id="allocation-data"></div>
+            </div>
+
+            <div class="slider-container">
+                <p class="text-dim" style="font-size: 0.9rem;">微調你的風險偏好</p>
+                <input type="range" id="risk-slider" min="-10" max="10" value="0">
+                <div style="display: flex; justify-content: space-between; margin-top: 0.5rem; font-size: 0.8rem;">
+                    <span>更保守</span>
+                    <span>更進取</span>
+                </div>
+            </div>
+
+            <button class="option-btn" style="margin-top: 2rem; width: 100%; text-align: center; border-color: var(--accent);" onclick="location.reload()">重新測驗</button>
+        </div>
+    </div>
+
+    <div class="footer">
+        100% 生活場景設計 • 無金融術語 • 心理學性格權重映射
+    </div>
+
+    <script type="module" src="src/main.js"></script>
+</body>
+</html>
